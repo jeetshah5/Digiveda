@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digiveda - AI Driven Digital Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <div class="logo">
+      <img src="logo.png" />
+      <span>DIGIVEDA</span>
+    </div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="btn-primary" onclick="openModal()">Schedule Consultation</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>
+        AI-Driven Digital Solutions for
+        <span>Scalable Business Growth</span>
+      </h1>
+      <p>
+        Digiveda empowers enterprises with AI-powered automation,
+        intelligent analytics, and scalable digital platforms designed
+        to accelerate innovation and deliver measurable business impact.
+      </p>
+    </div>
+    <img src="logo.png" class="hero-logo"/>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section light">
+  <div class="container">
+    <h2>Our Core Capabilities</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AI-Driven Digital Marketing & Growth</h3>
+        <p>AI-optimized campaigns, intelligent targeting, advanced analytics, and ROI-focused growth systems.</p>
+      </div>
+      <div class="card">
+        <h3>Photography & Videography</h3>
+        <p>High-impact brand visuals, ad creatives, and corporate storytelling built for engagement.</p>
+      </div>
+      <div class="card">
+        <h3>Data Science & AI Solutions</h3>
+        <p>AI dashboards, automation agents, predictive analytics, and intelligent workflow systems.</p>
+      </div>
+      <div class="card">
+        <h3>Web, App & SaaS Development</h3>
+        <p>Scalable, secure digital platforms engineered for performance and long-term growth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="section">
+  <div class="container">
+    <h2>Why Choose Digiveda</h2>
+    <div class="grid">
+      <div class="card small">
+        <h3>AI-First Execution</h3>
+        <p>Every solution is designed with intelligence at its core.</p>
+      </div>
+      <div class="card small">
+        <h3>Integrated Expertise</h3>
+        <p>Strategy, creativity, and engineering under one roof.</p>
+      </div>
+      <div class="card small">
+        <h3>Data-Driven Decisions</h3>
+        <p>Advanced analytics powering measurable business outcomes.</p>
+      </div>
+      <div class="card small">
+        <h3>Built for Scale</h3>
+        <p>Future-ready systems designed for long-term growth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section dark">
+  <div class="container center">
+    <h2>Let’s Build Intelligent Digital Solutions Together</h2>
+    <p>marketing@digiveda.net</p>
+    <button class="btn-primary" onclick="openModal()">Schedule Consultation</button>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h3>Schedule Consultation</h3>
+    <form onsubmit="submitForm(event)">
+      <input required placeholder="Full Name">
+      <input required type="email" placeholder="Email">
+      <input required placeholder="Phone Number">
+
+      <label>Services Looking For</label>
+      <div class="checkboxes">
+        <label><input type="checkbox"> AI Marketing</label>
+        <label><input type="checkbox"> Photography</label>
+        <label><input type="checkbox"> Data Science</label>
+        <label><input type="checkbox"> Web Development</label>
+      </div>
+
+      <div class="form-actions">
+        <button type="button" onclick="closeModal()">Cancel</button>
+        <button type="submit" class="btn-primary">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="success" class="success">Thank you! We will connect you soon.</div>
+
+<footer>© 2026 Digiveda. All Rights Reserved.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
